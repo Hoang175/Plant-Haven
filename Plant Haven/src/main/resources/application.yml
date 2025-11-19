@@ -1,0 +1,26 @@
+server:
+  port: 8088
+  servlet:
+    context-path: /planthaven
+
+spring:
+  application:
+    name: Plant Haven
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/plant_haven?useSSL=false&allowPublicKeyRetrieval=true&characterEncoding=UTF-8&serverTimezone=Asia/Ho_Chi_Minh
+    username: root
+    password: 123456
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update   # dev mode
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+  jackson:
+    serialization:
+      FAIL_ON_EMPTY_BEANS: false
